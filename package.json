@@ -1,0 +1,25 @@
+{
+  "name": "gymflow",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "overrides": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "@types/react": "~19.1.0",
+    "@types/react-dom": "~19.1.0"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.0.0",
+    "react-dom": "19.1.0"
+  },
+  "scripts": {
+    "web": "npm run dev --workspace=apps/web",
+    "mobile": "npm run start --workspace=apps/mobile",
+    "build:shared": "npm run build --workspace=packages/shared",
+    "test": "npm run test --workspaces --if-present"
+  }
+}
